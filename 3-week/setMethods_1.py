@@ -82,10 +82,7 @@ print(g)
 # =============================
 # 6. discard()
 # =============================
-# Removes a specific item from the set.
-# Does NOT raise an error if the item does not exist.
-
-h = {1, 2, 3, 4}
+# Removes a87
 
 h.discard(1)
 h.discard(7)  # No error

@@ -47,7 +47,7 @@ print("My Money in Bank Is: {:_d}".format(myMoney))
 print("My Money in Bank Is: {:,d}".format(myMoney))
 
 # ReArrange Items
-
+# {position:format_type}
 a, b, c = "One", "Two", "Three"
 print("Hello {} {} {}".format(a, b, c))  # Hello One Two Three
 print("Hello {1} {2} {0}".format(a, b, c))  # Hello Two Three One
